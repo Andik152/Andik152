@@ -1,4 +1,4 @@
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExazg4NDNmNjIzdWFjaG13NTB6b2dqbmF2MGtnOWQ2ZGN2dmh1M2xtNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/c4EbrLi3fx9Cj2YLyb/giphy.gif" alt="cyberpunk vibe" width="400"/>
+<img src="https://media.giphy.com/media/SJFRvyCfRjjwxXZ1YH/giphy.gif" alt="squidward spongebob" width="400"/>
 
 ---
 
@@ -19,7 +19,7 @@
 
 **📈 Activity Graph**
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Andik152&theme=github-compact" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Andik152&theme=github-compact" />
 
 ---
 
@@ -29,6 +29,8 @@
 
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" height="26" alt="Python"/>
 <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="25" alt="Node.js"/>  
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" height="26" alt="Java"/>
+<img src="https://skillicons.dev/icons?i=rust" height="26" alt="Rust"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" height="26" alt="HTML5"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" height="26" alt="JavaScript"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" height="26" alt="Firebase"/>
